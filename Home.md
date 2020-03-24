@@ -1,3 +1,5 @@
+gradle -q --console plain run
+
 gradle test jacocoTestReport
 
 gradle checkstyleMain
